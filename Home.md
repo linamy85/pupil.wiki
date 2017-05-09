@@ -4,6 +4,11 @@
 
 Before ready to use it gracefully, please follow this [developer page](https://docs.pupil-labs.com/#macos-dependencies).
 
+If some errors occur when installing `opencv`, please use the following command instead.
+```
+brew install opencv3 --with-contrib --with-python3 --without-python
+```
+
 ## Player
 
 ```
